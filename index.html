@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Instalacje elektryczne i fotowoltaika Rybnik | MW VOLT</title>
+<meta name="description" content="MW VOLT z Rybnika: instalacje elektryczne, fotowoltaika i farmy PV, monitoring, oświetlenie drogowe, pomiary i projektowanie, podnośnik koszowy, dźwig i koparko-ładowarka. Od 2012 r.">
+<link rel="canonical" href="https://mwvolt.pl/">
+<meta name="theme-color" content="#0D1B2E">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/saira-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-tel-640.webp" media="(max-width:700px) and (orientation:portrait)">
+<link rel="preload" as="image" imagesrcset="img/hero-960.webp 960w, img/hero-1600.webp 1600w, img/hero-2560.webp 2560w" imagesizes="100vw" media="(min-width:701px), (orientation:landscape)">
+<style>
+@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Saira";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/saira-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B2,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--zolty:#FBEA26;--granat:#0D1B2E;--granat2:#16283F;--tekst:#1A2230;--szary:#5A6475;--tlo2:#F1F3F6;--linia:#DDE2E9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 Manrope,Arial,sans-serif;color:var(--tekst);background:#fff;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Saira,"Arial Narrow",Arial,sans-serif;font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,50px)}
+h3{font-size:22px;line-height:1.2}
+p{margin:0 0 14px}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.sek{padding:clamp(64px,9vw,120px) 0}
+.szara{background:var(--tlo2)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--szary);max-width:720px}
+
+/* przyciski: prostokat ze scietym rogiem jak bok trojkata z logo */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font:700 17px/1 Saira,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%);transition:background .2s,color .2s}
+.btn-z{background:var(--zolty);color:var(--granat)}
+.btn-z:hover{background:#fff}
+.btn-o{background:rgba(13,27,46,.62);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);white-space:nowrap}
+.btn-o:hover{background:#fff;color:var(--granat)}
+.btn-g{background:var(--granat);color:#fff}
+.btn-g:hover{background:var(--granat2)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* naglowek */
+.nag{position:fixed;inset:0 0 auto 0;z-index:50;height:72px;display:flex;align-items:center;transition:background .25s,box-shadow .25s,color .25s;color:#fff}
+.nag .w{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1400px}
+.logo{display:block;width:176px;color:var(--zolty)}
+.logo svg{display:block;width:100%;height:auto}
+.nag nav{display:flex;align-items:center;gap:30px}
+.nag nav a{text-decoration:none;font-weight:700;font-size:16px}
+.nag nav a:not(.btn):hover{color:var(--zolty)}
+.nag .btn{min-height:44px;padding:0 20px;font-size:16px}
+.nag.on{background:#fff;color:var(--granat);box-shadow:0 1px 0 var(--linia)}
+.nag.on .logo{color:var(--granat)}
+.nag.on nav a:not(.btn):hover{color:#8a7a00}
+.burger{display:none;width:48px;height:48px;border:0;background:none;color:inherit;cursor:pointer;padding:12px;margin-right:-12px}
+.burger span{display:block;height:2px;background:currentColor;margin:6px 0;transition:transform .25s,opacity .25s}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:var(--granat);overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,18,31,.94) 0%,rgba(9,18,31,.82) 30%,rgba(9,18,31,.35) 62%,rgba(9,18,31,.15) 80%,rgba(9,18,31,.45) 100%)}
+.hero .w{position:relative;z-index:2;width:100%;max-width:1400px;padding-top:96px;padding-bottom:clamp(36px,7vh,88px)}
+.hero h1{font-size:clamp(34px,5.2vw,76px);max-width:17ch;text-wrap:balance}
+.hero p{font-size:clamp(17px,1.5vw,21px);max-width:620px;margin:18px 0 0;color:#E8ECF2}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+/* zakres */
+.zakres{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.lista-z{list-style:none;margin:0;padding:0;border-top:1px solid var(--linia)}
+.lista-z li{display:flex;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--linia);font:600 clamp(19px,1.7vw,23px)/1.25 Saira,Arial,sans-serif}
+.lista-z li::before{content:"";flex:none;width:14px;height:12px;background:var(--granat);clip-path:polygon(50% 0,100% 100%,0 100%);transform:translateY(-1px)}
+
+/* karty oferty: przesuwane */
+.gl{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:36px}
+.str{display:flex;gap:10px}
+.str button{width:52px;height:52px;border:0;background:var(--granat);color:#fff;cursor:pointer;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+.str button:hover{background:var(--zolty);color:var(--granat)}
+.str svg{width:22px;height:22px;display:block;margin:auto}
+.tor{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(280px,31%,400px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;cursor:grab;overscroll-behavior-x:contain}
+.tor::-webkit-scrollbar{display:none}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.tor.ciag *{pointer-events:none}
+.karta{scroll-snap-align:start;background:#fff;display:flex;flex-direction:column;user-select:none}
+.karta .fot{aspect-ratio:4/3;overflow:hidden;clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%)}
+.karta .fot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.karta:hover .fot img{transform:scale(1.04)}
+.karta .opis{padding:22px 22px 26px}
+.karta h3{margin-bottom:10px}
+.karta p{font-size:16px;color:var(--szary);margin:0}
+
+/* fotowoltaika krok po kroku */
+.pv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.pv .fot{position:relative}
+.pv .fot img{width:100%;aspect-ratio:4/5;object-fit:cover;clip-path:polygon(0 0,calc(100% - 56px) 0,100% 56px,100% 100%,0 100%)}
+.kroki{list-style:none;padding:0;margin:28px 0 0;counter-reset:k}
+.kroki li{padding:18px 0 18px 0;border-top:1px solid var(--linia)}
+.kroki li:last-child{border-bottom:1px solid var(--linia)}
+.kroki b{display:block;font:700 20px/1.25 Saira,Arial,sans-serif;margin-bottom:4px}
+.kroki span{color:var(--szary);font-size:16px}
+
+/* ciemna sekcja: realizacje */
+.ciemna{background:var(--granat);color:#fff}
+.ciemna .lead{color:#C3CCD8}
+.blyskawica{display:block;width:100%;height:18px;color:var(--zolty);margin:0 0 48px}
+.galeria{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(280px,46%,640px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;margin-top:36px}
+.galeria::-webkit-scrollbar{display:none}
+.galeria.ciag{cursor:grabbing;scroll-snap-type:none}
+.galeria.ciag *{pointer-events:none}
+.galeria figure{margin:0;scroll-snap-align:start;user-select:none}
+.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.galeria figcaption{font-size:15px;color:#AEB9C8;padding-top:10px}
+.ciemna .str button{background:var(--zolty);color:var(--granat)}
+.ciemna .str button:hover{background:#fff}
+.gw{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:64px;border-top:1px solid rgba(255,255,255,.18)}
+.gw div{padding:26px 28px 6px 0}
+.gw div+div{padding-left:28px;border-left:1px solid rgba(255,255,255,.18)}
+.gw b{display:block;font:700 22px/1.2 Saira,Arial,sans-serif;color:var(--zolty);margin-bottom:8px}
+.gw p{color:#C3CCD8;font-size:16px}
+
+/* dwie uslugi obok siebie */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+.duo article img{width:100%;aspect-ratio:16/10;object-fit:cover;margin-bottom:24px;clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,0 100%)}
+.duo h3{font-size:clamp(24px,2.4vw,32px);margin-bottom:12px}
+.duo ul{margin:14px 0 0;padding-left:20px;color:var(--szary)}
+.duo li{margin:4px 0}
+
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,6vw,96px)}
+.dane{margin-top:28px;display:grid;gap:18px}
+.dane a,.dane div{display:flex;gap:14px;align-items:flex-start;text-decoration:none;font-size:18px}
+.dane svg{width:24px;height:24px;flex:none;margin-top:2px;color:var(--granat)}
+.dane small{display:block;color:var(--szary);font-size:14px}
+.dane b{font-weight:700}
+form{background:#fff;padding:clamp(22px,3vw,40px);display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:6px solid var(--zolty)}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1px solid #C6CDD8;background:#fff;color:var(--tekst);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--granat);outline-offset:0;border-color:var(--granat)}
+textarea{min-height:120px;resize:vertical}
+.cale{grid-column:1/-1}
+.uwaga{font-size:13px;color:var(--szary);margin:0}
+
+/* stopka */
+.stopka{background:#09131F;color:#C3CCD8;padding:56px 0 28px;font-size:15px}
+.stopka .w{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.stopka .logo{width:190px;margin-bottom:16px}
+.stopka h4{font:700 16px/1.2 Saira,Arial,sans-serif;color:#fff;margin:0 0 12px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:var(--zolty)}
+.stopka ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:8px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+.kr{display:none}
+/* pasek na telefonie */
+.pasek{display:none}
+
+@media (max-width:980px){
+ .zakres,.pv,.kontakt{grid-template-columns:1fr}
+ .pv .fot img{aspect-ratio:16/9}
+ .gw{grid-template-columns:1fr}
+ .gw div+div{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.18)}
+ .gw div{padding:22px 0 4px}
+ .duo{grid-template-columns:1fr;gap:48px}
+ .stopka .w{grid-template-columns:1fr 1fr}
+ .stopka .w>div:first-child{grid-column:1/-1}
+}
+@media (max-width:860px){
+ .nag nav{position:fixed;inset:72px 0 auto 0;background:#fff;color:var(--granat);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 24px;box-shadow:0 12px 24px rgba(0,0,0,.12);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility 0s .2s}
+ .nag nav a:not(.btn){padding:15px 0;border-bottom:1px solid var(--linia);font-size:19px}
+ .nag nav .btn{margin-top:18px;min-height:52px}
+ .nag.menu nav{opacity:1;transform:none;visibility:visible;transition:opacity .2s,transform .2s}
+ .nag.menu{background:#fff;color:var(--granat)}
+ .nag.menu .logo{color:var(--granat)}
+ .burger{display:block}
+ .nag.menu .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+ .nag.menu .burger span:nth-child(2){opacity:0}
+ .nag.menu .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+}
+@media (max-width:700px){
+ body{font-size:16px}
+ .nag{height:64px}
+ .nag nav{top:64px}
+ .logo{width:148px}
+ .hero .w{padding-top:84px;padding-bottom:28px}
+ .hero h1{font-size:clamp(31px,8.6vw,40px)}
+ .hero p{font-size:16.5px;margin-top:14px}
+ .hero .cta{margin-top:24px;display:grid;grid-template-columns:1fr auto;gap:10px}
+ .hero .cta .btn{padding:0 12px;font-size:16px}
+  .gl{display:block}
+ .gl .str{display:none}
+ .tor{grid-auto-columns:82%;gap:14px;margin:0 -20px;padding:0 20px;scroll-padding:0 20px}
+ .galeria{grid-auto-columns:86%;margin:28px -20px 0;padding:0 20px;scroll-padding:0 20px}
+ form{grid-template-columns:1fr}
+ .stopka{padding-bottom:96px}
+ .pasek{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;height:62px;background:var(--granat);box-shadow:0 -4px 16px rgba(0,0,0,.2);transform:translateY(100%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s}
+ .pasek.on{transform:none;visibility:visible;transition:transform .3s ease,visibility 0s}
+ .pasek a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;font:700 17px/1 Saira,Arial,sans-serif}
+ .pasek a:first-child{background:var(--zolty);color:var(--granat)}
+ .pasek svg{width:20px;height:20px}
+}
+@media (max-width:389px){.hero .cta .dl{display:none}.hero .cta .kr{display:inline}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="nag" id="nag">
+ <div class="w">
+  <a class="logo" href="#" aria-label="MW VOLT - strona główna"><svg viewBox="0 0 850.39 135.46" role="img" aria-label="MW VOLT"><g fill="currentColor"><g transform="translate(0 -2.86)"><path d="M7,138.29c-7,0-8.79-3.3-5.31-9.38q14.41-25.18,28.81-50.39Q45.64,52.2,60.86,25.93C64.72,19.25,68.55,12.55,72.67,6c1-1.5,3-3.17,4.58-3.17s3.57,1.73,4.47,3.25q14.94,25.28,29.55,50.75c7.88,13.67,15.65,27.41,23.5,41.11q9.31,16.29,18.73,32.53a5.05,5.05,0,0,1-3.48,7.71,20.74,20.74,0,0,1-3.44.08c-23.19,0-116.23,0-139.55,0M77.14,17.93,16,125.52H138.15c-20.29-35.77-40.43-71.3-61-107.59"/><path d="M72.9,77.6l18.4-7.21C88.52,80.64,86,90.09,83.38,99.55a14.31,14.31,0,0,1-.64,2.56c-1.15,2.4-.92,4.09,2.41,4.29-3.1,4.7-5.94,9-9.38,14.21l-5.09-14.8c4.34-.15,4.85-3.22,5.59-6.15C77.45,95,78.7,90.44,80.14,85L62.39,91.94c1.26-5.22,2.22-9.74,3.47-14.17,2.34-8.38,4.2-16.45,6.33-24.88.94-3.75,1.3-5.17,1.3-5.17s9.76.13,12.29,0C81.42,57.85,77.3,67.39,72.9,77.6"/><path d="M224.21,87.92q1,2.22,1.92,4.56.93-2.39,2-4.64c.69-1.5,1.39-3,2.12-4.37l20.27-39.94a6.72,6.72,0,0,1,1.11-1.6,3.61,3.61,0,0,1,1.27-.84,4.47,4.47,0,0,1,1.6-.27h16.07v78.92H254.37V74.32q0-3.3.33-7.16l-20.93,40.6a6.87,6.87,0,0,1-2.62,2.88,7.3,7.3,0,0,1-3.77,1h-2.5a7.26,7.26,0,0,1-3.76-1,6.89,6.89,0,0,1-2.63-2.88l-21-40.65c.14,1.27.25,2.52.32,3.77s.11,2.39.11,3.44v45.42H181.74V40.82h16.07a4.44,4.44,0,0,1,1.6.27,3.61,3.61,0,0,1,1.27.84,6.72,6.72,0,0,1,1.11,1.6l20.33,40.1q1.08,2.07,2.09,4.29"/><path d="M283,40.77h15.39a7,7,0,0,1,4,1.08,5,5,0,0,1,2.09,2.87l10.84,41.2c.36,1.34.72,2.76,1.08,4.28a38.87,38.87,0,0,1,.81,4.77q.54-2.55,1.2-4.8c.43-1.49.84-2.91,1.24-4.25l12.79-41.2A5.67,5.67,0,0,1,334.51,42a6.18,6.18,0,0,1,3.88-1.22h5.42a6.85,6.85,0,0,1,3.93,1,5.5,5.5,0,0,1,2.14,2.9l12.68,41.2c.4,1.26.81,2.61,1.25,4s.81,3,1.14,4.58c.29-1.59.58-3.11.89-4.56s.62-2.8,1-4.06l10.84-41.2A5.18,5.18,0,0,1,379.69,42a6.38,6.38,0,0,1,3.9-1.19H398l-24.39,79H357L342.18,70.8c-.25-.76-.51-1.59-.78-2.5s-.54-1.86-.79-2.87c-.25,1-.52,2-.79,2.87s-.53,1.74-.78,2.5L324,119.74H307.38Z"/><path d="M404,40.77h14.75a6.56,6.56,0,0,1,3.9,1.08,6,6,0,0,1,2.17,2.87L440.07,87c.69,1.85,1.39,3.85,2.09,6s1.36,4.44,2,6.83c.5-2.39,1.09-4.66,1.76-6.83s1.33-4.17,2-6l15.18-42.28a6.28,6.28,0,0,1,6-3.95h14.85l-31.65,79H435.63Z"/><path d="M570.49,80.23a42.39,42.39,0,0,1-3,15.93,37.69,37.69,0,0,1-21.24,21.36,47.16,47.16,0,0,1-33.58,0,37.73,37.73,0,0,1-21.33-21.36,44.37,44.37,0,0,1,0-31.87,37.85,37.85,0,0,1,8.35-12.79,38.58,38.58,0,0,1,13-8.51,44.16,44.16,0,0,1,16.8-3.09A43.61,43.61,0,0,1,546.29,43a38.51,38.51,0,0,1,12.92,8.53,38.12,38.12,0,0,1,8.32,12.8,42.24,42.24,0,0,1,3,15.88m-18.76,0a34.24,34.24,0,0,0-1.51-10.55,22.48,22.48,0,0,0-4.37-7.94,18.8,18.8,0,0,0-7-5A23.92,23.92,0,0,0,529.51,55a24.29,24.29,0,0,0-9.46,1.74,18.82,18.82,0,0,0-7,5,22.31,22.31,0,0,0-4.36,7.94,33.93,33.93,0,0,0-1.52,10.55,34,34,0,0,0,1.52,10.59,22.27,22.27,0,0,0,4.36,8,18.53,18.53,0,0,0,7,5,24.66,24.66,0,0,0,9.46,1.71,24.28,24.28,0,0,0,9.38-1.71,18.5,18.5,0,0,0,7-5,22.44,22.44,0,0,0,4.37-8,34.32,34.32,0,0,0,1.51-10.59"/><path d="M694,111.23a9,9,0,0,1,.74-3.63,9.14,9.14,0,0,1,2-2.93,9.6,9.6,0,0,1,3-2,9.81,9.81,0,0,1,3.79-.73,9.63,9.63,0,0,1,3.74.73,10,10,0,0,1,3,2,9.06,9.06,0,0,1,2,2.93,9,9,0,0,1,.73,3.63,9.17,9.17,0,0,1-.73,3.66,8.84,8.84,0,0,1-2,3,9.4,9.4,0,0,1-3,2,9.8,9.8,0,0,1-3.74.7,10,10,0,0,1-3.79-.7,9.06,9.06,0,0,1-3-2,8.91,8.91,0,0,1-2-3,9.17,9.17,0,0,1-.74-3.66"/><path d="M746.54,93.34v26.4H728.22v-79h27.86a45.94,45.94,0,0,1,14.34,2,27.53,27.53,0,0,1,9.86,5.44A21.22,21.22,0,0,1,786,56.38a27.71,27.71,0,0,1,1.85,10.19A30.06,30.06,0,0,1,786,77.41a21.73,21.73,0,0,1-5.8,8.45,27.34,27.34,0,0,1-9.89,5.51,45.38,45.38,0,0,1-14.18,2Zm0-13.82h9.54q7.15,0,10.3-3.41t3.14-9.54a14.28,14.28,0,0,0-.81-4.93,9.93,9.93,0,0,0-2.47-3.83,11.15,11.15,0,0,0-4.17-2.46,18.42,18.42,0,0,0-6-.87h-9.54Z"/></g><polygon points="603.01 102.25 632.28 102.25 632.28 116.88 584.69 116.88 584.69 37.91 603.01 37.91 603.01 102.25"/><polygon points="693.96 37.91 693.96 52.43 671.74 52.43 671.74 116.88 653.42 116.88 653.42 52.43 631.2 52.43 631.2 37.91 693.96 37.91"/><polygon points="821.12 102.25 850.39 102.25 850.39 116.88 802.8 116.88 802.8 37.91 821.12 37.91 821.12 102.25"/></g></svg></a>
+  <nav id="menu" aria-label="Menu główne">
+   <a href="#oferta">Oferta</a>
+   <a href="#fotowoltaika">Fotowoltaika</a>
+   <a href="#realizacje">Realizacje</a>
+   <a href="#o-firmie">O firmie</a>
+   <a class="btn btn-z" href="#kontakt">Kontakt</a>
+  </nav>
+  <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <picture>
+  <source media="(max-width:700px) and (orientation:portrait)" srcset="img/hero-tel-640.webp 640w, img/hero-tel-1023.webp 1023w" sizes="100vw">
+  <img src="img/hero-1600.webp" srcset="img/hero-960.webp 960w, img/hero-1600.webp 1600w, img/hero-2560.webp 2560w" sizes="100vw" width="2560" height="1705" alt="Farma fotowoltaiczna z lotu ptaka wśród pól" fetchpriority="high">
+ </picture>
+ <div class="w">
+  <h1>Instalacje elektryczne i fotowoltaika w Rybniku</h1>
+  <p>Wszystko, czego potrzebujesz, w jednym miejscu: od pomiarów i projektu, przez montaż, po serwis. Także farmy PV, monitoring i oświetlenie dróg.</p>
+  <div class="cta">
+   <a class="btn btn-z" href="#kontakt"><span class="dl">Zapytaj o wycenę</span><span class="kr">Wycena</span></a>
+   <a class="btn btn-o" href="tel:+48502662085"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>502 662 085</a>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="o-firmie">
+ <div class="w zakres">
+  <div>
+   <h2>Od projektu po serwis, z jednym wykonawcą</h2>
+   <p class="lead" style="margin-top:22px">Działamy od 2012 roku. Prowadzimy inwestycje od pierwszych pomiarów i projektu, przez instalację, aż po konserwację i serwis. Nie trzeba szukać osobno elektryka, projektanta, ekipy od wykopów i sprzętu do pracy na wysokości.</p>
+   <p class="lead">Pracujemy w budynkach mieszkalnych, obiektach firm i zakładach przemysłowych, a także przy drogach.</p>
+  </div>
+  <ul class="lista-z">
+   <li>Instalacje fotowoltaiczne i farmy PV</li>
+   <li>Instalacje elektryczne i przemysłowe</li>
+   <li>Monitoring i kontrola dostępu</li>
+   <li>Pomiary i projektowanie</li>
+   <li>Oświetlenie drogowe</li>
+   <li>Podnośnik koszowy, dźwig, koparko-ładowarka</li>
+  </ul>
+ </div>
+</section>
+
+<section class="sek szara" id="oferta">
+ <div class="w">
+  <div class="gl">
+   <div>
+    <h2>Oferta</h2>
+    <p class="lead" style="margin:16px 0 0">Przesuń, żeby zobaczyć wszystkie usługi.</p>
+   </div>
+   <div class="str" data-tor="tor1"><button type="button" aria-label="Poprzednie" data-k="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Następne" data-k="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+  <div class="tor" id="tor1">
+   <article class="karta"><div class="fot"><img src="img/pv-640.webp" srcset="img/pv-640.webp 640w, img/pv-960.webp 960w" sizes="(max-width:700px) 82vw, 400px" width="640" height="360" loading="lazy" alt="Panele fotowoltaiczne w słońcu"></div><div class="opis"><h3>Instalacje fotowoltaiczne</h3><p>Analiza zużycia energii, projekt dopasowany do budynku, montaż paneli, monitoring produkcji, gwarancja i serwis.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/elektryka-640.webp" srcset="img/elektryka-640.webp 640w, img/elektryka-960.webp 960w" sizes="(max-width:700px) 82vw, 400px" width="640" height="360" loading="lazy" alt="Pomiar w rozdzielnicy elektrycznej"></div><div class="opis"><h3>Instalacje elektryczne</h3><p>Budynki mieszkalne, komercyjne i przemysłowe: projekt, wykonanie i modernizacja, zasilanie maszyn, linie produkcyjne, rozdzielnice.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/farma-pv-640.webp" srcset="img/farma-pv-640.webp 640w, img/farma-pv-960.webp 960w" sizes="(max-width:700px) 82vw, 400px" width="640" height="360" loading="lazy" alt="Farma fotowoltaiczna o zachodzie słońca"></div><div class="opis"><h3>Farmy fotowoltaiczne</h3><p>Kompleksowa budowa farm: inżynierowie, projektanci i ekipy techniczne pracują przy jednej inwestycji od projektu do uruchomienia.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/monitoring-640.webp" srcset="img/monitoring-640.webp 640w, img/monitoring-960.webp 960w" sizes="(max-width:700px) 82vw, 400px" width="640" height="360" loading="lazy" alt="Kamera monitoringu pod sufitem"></div><div class="opis"><h3>Monitoring i kontrola dostępu</h3><p>Kamery CCTV i IP z analizą obrazu, nagłośnienie, interkomy i wideodomofony, karty zbliżeniowe i czytniki RFID.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/projekt-640.webp" srcset="img/projekt-640.webp 640w, img/projekt-960.webp 960w" sizes="(max-width:700px) 82vw, 400px" width="640" height="360" loading="lazy" alt="Projekt budynku na biurku"></div><div class="opis"><h3>Pomiary i projektowanie</h3><p>Pomiary terenu (skanowanie laserowe, fotogrametria), projekty architektoniczne i branżowe, doradztwo, certyfikaty energetyczne.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/oswietlenie-640.webp" srcset="img/oswietlenie-640.webp 640w, img/oswietlenie-960.webp 960w" sizes="(max-width:700px) 82vw, 400px" width="640" height="360" loading="lazy" alt="Oświetlona droga nocą"></div><div class="opis"><h3>Oświetlenie drogowe</h3><p>Projekt, montaż opraw LED i konserwacja oświetlenia dróg, zgodnie z normami i z myślą o niskim zużyciu energii.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/podnosnik-640.webp" srcset="img/podnosnik-640.webp 640w, img/podnosnik-960.webp 960w" sizes="(max-width:700px) 82vw, 400px" width="640" height="480" loading="lazy" alt="Podnośnik koszowy"></div><div class="opis"><h3>Podnośnik koszowy i dźwig</h3><p>Prace instalacyjne i konserwacyjne na wysokości, montaż i demontaż, przenoszenie ciężkich elementów.</p></div></article>
+   <article class="karta"><div class="fot"><img src="img/koparka-640.webp" srcset="img/koparka-640.webp 640w, img/koparka-960.webp 960w" sizes="(max-width:700px) 82vw, 400px" width="640" height="360" loading="lazy" alt="Koparka na placu budowy"></div><div class="opis"><h3>Usługi koparko-ładowarką</h3><p>Wykopy pod fundamenty i kable, prace wyburzeniowe, kształtowanie terenu, załadunek materiałów i prace drogowe.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="sek" id="fotowoltaika">
+ <div class="w pv">
+  <div class="fot"><picture><source media="(max-width:980px)" srcset="img/onas-640.webp 640w, img/onas-960.webp 960w" sizes="100vw"><img src="img/onas-pion-864.webp" srcset="img/onas-pion-640.webp 640w, img/onas-pion-864.webp 864w" sizes="560px" width="864" height="1080" loading="lazy" alt="Elektryk przy rozdzielnicy"></picture></div>
+  <div>
+   <h2>Fotowoltaika krok po kroku</h2>
+   <p class="lead" style="margin-top:18px">Instalację planujemy pod Państwa realne zużycie prądu, nie pod katalog.</p>
+   <ol class="kroki">
+    <li><b>Analiza energetyczna</b><span>Sprawdzamy obiekt i aktualny pobór energii, żeby dobrać moc instalacji.</span></li>
+    <li><b>Projekt i montaż</b><span>Projekt uwzględnia miejsce, nasłonecznienie i sprawność paneli. Po akceptacji montujemy instalację.</span></li>
+    <li><b>Kontrola zużycia</b><span>System monitoringu pokazuje na bieżąco, ile energii instalacja produkuje i ile zużywa dom lub firma.</span></li>
+    <li><b>Gwarancja i serwis</b><span>Instalacje mają długoterminową gwarancję, a regularny serwis utrzymuje ich wydajność.</span></li>
+   </ol>
+   <a class="btn btn-g" href="#kontakt" style="margin-top:30px">Zapytaj o fotowoltaikę</a>
+  </div>
+ </div>
+</section>
+
+<section class="sek ciemna" id="realizacje">
+ <div class="w">
+  <svg class="blyskawica" viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9H520L540 2 560 16 580 9H1200" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+  <div class="gl">
+   <div>
+    <h2>Realizacje</h2>
+    <p class="lead" style="margin:16px 0 0">Budowa jednej z naszych farm fotowoltaicznych, zdjęcia z drona.</p>
+   </div>
+   <div class="str" data-tor="gal"><button type="button" aria-label="Poprzednie" data-k="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Następne" data-k="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+  <div class="galeria" id="gal">
+   <figure><img src="img/farma-1-640.webp" srcset="img/farma-1-640.webp 640w, img/farma-1-960.webp 960w" sizes="(max-width:700px) 86vw, 640px" width="640" height="480" loading="lazy" alt="Rzędy paneli farmy fotowoltaicznej wśród drzew"><figcaption>Farma fotowoltaiczna, widok z góry</figcaption></figure>
+   <figure><img src="img/farma-2-640.webp" srcset="img/farma-2-640.webp 640w, img/farma-2-960.webp 960w" sizes="(max-width:700px) 86vw, 640px" width="640" height="480" loading="lazy" alt="Farma fotowoltaiczna z lotu ptaka"><figcaption>Konstrukcje i panele w całym obrysie działki</figcaption></figure>
+   <figure><img src="img/farma-3-640.webp" srcset="img/farma-3-640.webp 640w, img/farma-3-960.webp 960w" sizes="(max-width:700px) 86vw, 640px" width="640" height="480" loading="lazy" alt="Panele farmy fotowoltaicznej z drona"><figcaption>Montaż paneli na stołach</figcaption></figure>
+   <figure><img src="img/farma-4-640.webp" srcset="img/farma-4-640.webp 640w, img/farma-4-960.webp 960w" sizes="(max-width:700px) 86vw, 640px" width="640" height="480" loading="lazy" alt="Farma fotowoltaiczna, rzędy paneli"><figcaption>Rzędy paneli przed uruchomieniem</figcaption></figure>
+  </div>
+  <div class="gw">
+   <div><b>Generalny wykonawca</b><p>Bierzemy na siebie całą inwestycję i koordynację branż.</p></div>
+   <div><b>Własny sprzęt</b><p>Podnośnik koszowy, dźwig i koparko-ładowarka do prac na budowie i na wysokości.</p></div>
+   <div><b>Od 2012 roku</b><p>Ponad 10 lat na rynku elektroenergetycznym.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sek">
+ <div class="w">
+  <h2 style="margin-bottom:40px">Drogi i prace na wysokości</h2>
+  <div class="duo">
+   <article>
+    <img src="img/oswietlenie-960.webp" srcset="img/oswietlenie-640.webp 640w, img/oswietlenie-960.webp 960w" sizes="(max-width:980px) 100vw, 600px" width="960" height="540" loading="lazy" alt="Oświetlenie ulicy nocą">
+    <h3>Budowa i projekt oświetlenia drogowego</h3>
+    <p>Projektujemy, montujemy i konserwujemy oświetlenie dróg. Stosujemy energooszczędne oprawy LED, a projekty są zgodne z aktualnymi normami.</p>
+    <ul><li>planowanie i projekt</li><li>montaż opraw i instalacja elektryczna</li><li>konserwacja i zarządzanie systemem</li></ul>
+   </article>
+   <article>
+    <img src="img/podnosnik-960.webp" srcset="img/podnosnik-640.webp 640w, img/podnosnik-960.webp 960w" sizes="(max-width:980px) 100vw, 600px" width="960" height="720" loading="lazy" alt="Kosz podnośnika na tle nieba">
+    <h3>Usługi podnośnikiem koszowym i dźwigiem</h3>
+    <p>Prace na wysokości w przemyśle, budownictwie i reklamie, także w trudno dostępnych miejscach. Pomagamy też dobrać sprzęt i sposób wykonania.</p>
+    <ul><li>instalacje i konserwacja na wysokości</li><li>montaż i demontaż konstrukcji</li><li>transport i przenoszenie ciężkich materiałów</li></ul>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="sek szara" id="kontakt">
+ <div class="w kontakt">
+  <div>
+   <h2>Kontakt</h2>
+   <p class="lead" style="margin-top:18px">Prosimy opisać, co jest do zrobienia. Odpowiemy z wyceną lub pytaniami o szczegóły.</p>
+   <div class="dane">
+    <a href="tel:+48502662085"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span><small>Telefon</small><b>502 662 085</b></span></a>
+    <a href="mailto:mwvolt@op.pl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg><span><small>E-mail</small><b>mwvolt@op.pl</b></span></a>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><small>Adres</small><b>ul. Wiejska 10, 44-200 Rybnik</b></span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>Godziny</small><b>pon.-pt. 8:00-16:00</b></span></div>
+   </div>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.uwaga').textContent='To podgląd strony, formularz jeszcze nie wysyła wiadomości.'">
+   <div><label for="f1">Imię i nazwisko</label><input id="f1" autocomplete="name"></div>
+   <div><label for="f2">Firma</label><input id="f2" autocomplete="organization"></div>
+   <div><label for="f3">E-mail</label><input id="f3" type="email" autocomplete="email"></div>
+   <div><label for="f4">Telefon</label><input id="f4" type="tel" autocomplete="tel"></div>
+   <div class="cale"><label for="f5">Usługa</label><select id="f5"><option>Instalacja fotowoltaiczna</option><option>Farma fotowoltaiczna</option><option>Instalacja elektryczna</option><option>Monitoring i kontrola dostępu</option><option>Pomiary i projektowanie</option><option>Oświetlenie drogowe</option><option>Podnośnik koszowy lub dźwig</option><option>Koparko-ładowarka</option><option>Inne</option></select></div>
+   <div class="cale"><label for="f6">Wiadomość</label><textarea id="f6" placeholder="Miejsce, zakres prac, termin"></textarea></div>
+   <div class="cale"><button class="btn btn-z" type="submit">Wyślij zapytanie</button></div>
+   <p class="uwaga cale">Odpowiadamy w dni robocze.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="w">
+  <div>
+   <span class="logo" style="color:var(--zolty)"><svg viewBox="0 0 850.39 135.46" role="img" aria-label="MW VOLT"><g fill="currentColor"><g transform="translate(0 -2.86)"><path d="M7,138.29c-7,0-8.79-3.3-5.31-9.38q14.41-25.18,28.81-50.39Q45.64,52.2,60.86,25.93C64.72,19.25,68.55,12.55,72.67,6c1-1.5,3-3.17,4.58-3.17s3.57,1.73,4.47,3.25q14.94,25.28,29.55,50.75c7.88,13.67,15.65,27.41,23.5,41.11q9.31,16.29,18.73,32.53a5.05,5.05,0,0,1-3.48,7.71,20.74,20.74,0,0,1-3.44.08c-23.19,0-116.23,0-139.55,0M77.14,17.93,16,125.52H138.15c-20.29-35.77-40.43-71.3-61-107.59"/><path d="M72.9,77.6l18.4-7.21C88.52,80.64,86,90.09,83.38,99.55a14.31,14.31,0,0,1-.64,2.56c-1.15,2.4-.92,4.09,2.41,4.29-3.1,4.7-5.94,9-9.38,14.21l-5.09-14.8c4.34-.15,4.85-3.22,5.59-6.15C77.45,95,78.7,90.44,80.14,85L62.39,91.94c1.26-5.22,2.22-9.74,3.47-14.17,2.34-8.38,4.2-16.45,6.33-24.88.94-3.75,1.3-5.17,1.3-5.17s9.76.13,12.29,0C81.42,57.85,77.3,67.39,72.9,77.6"/><path d="M224.21,87.92q1,2.22,1.92,4.56.93-2.39,2-4.64c.69-1.5,1.39-3,2.12-4.37l20.27-39.94a6.72,6.72,0,0,1,1.11-1.6,3.61,3.61,0,0,1,1.27-.84,4.47,4.47,0,0,1,1.6-.27h16.07v78.92H254.37V74.32q0-3.3.33-7.16l-20.93,40.6a6.87,6.87,0,0,1-2.62,2.88,7.3,7.3,0,0,1-3.77,1h-2.5a7.26,7.26,0,0,1-3.76-1,6.89,6.89,0,0,1-2.63-2.88l-21-40.65c.14,1.27.25,2.52.32,3.77s.11,2.39.11,3.44v45.42H181.74V40.82h16.07a4.44,4.44,0,0,1,1.6.27,3.61,3.61,0,0,1,1.27.84,6.72,6.72,0,0,1,1.11,1.6l20.33,40.1q1.08,2.07,2.09,4.29"/><path d="M283,40.77h15.39a7,7,0,0,1,4,1.08,5,5,0,0,1,2.09,2.87l10.84,41.2c.36,1.34.72,2.76,1.08,4.28a38.87,38.87,0,0,1,.81,4.77q.54-2.55,1.2-4.8c.43-1.49.84-2.91,1.24-4.25l12.79-41.2A5.67,5.67,0,0,1,334.51,42a6.18,6.18,0,0,1,3.88-1.22h5.42a6.85,6.85,0,0,1,3.93,1,5.5,5.5,0,0,1,2.14,2.9l12.68,41.2c.4,1.26.81,2.61,1.25,4s.81,3,1.14,4.58c.29-1.59.58-3.11.89-4.56s.62-2.8,1-4.06l10.84-41.2A5.18,5.18,0,0,1,379.69,42a6.38,6.38,0,0,1,3.9-1.19H398l-24.39,79H357L342.18,70.8c-.25-.76-.51-1.59-.78-2.5s-.54-1.86-.79-2.87c-.25,1-.52,2-.79,2.87s-.53,1.74-.78,2.5L324,119.74H307.38Z"/><path d="M404,40.77h14.75a6.56,6.56,0,0,1,3.9,1.08,6,6,0,0,1,2.17,2.87L440.07,87c.69,1.85,1.39,3.85,2.09,6s1.36,4.44,2,6.83c.5-2.39,1.09-4.66,1.76-6.83s1.33-4.17,2-6l15.18-42.28a6.28,6.28,0,0,1,6-3.95h14.85l-31.65,79H435.63Z"/><path d="M570.49,80.23a42.39,42.39,0,0,1-3,15.93,37.69,37.69,0,0,1-21.24,21.36,47.16,47.16,0,0,1-33.58,0,37.73,37.73,0,0,1-21.33-21.36,44.37,44.37,0,0,1,0-31.87,37.85,37.85,0,0,1,8.35-12.79,38.58,38.58,0,0,1,13-8.51,44.16,44.16,0,0,1,16.8-3.09A43.61,43.61,0,0,1,546.29,43a38.51,38.51,0,0,1,12.92,8.53,38.12,38.12,0,0,1,8.32,12.8,42.24,42.24,0,0,1,3,15.88m-18.76,0a34.24,34.24,0,0,0-1.51-10.55,22.48,22.48,0,0,0-4.37-7.94,18.8,18.8,0,0,0-7-5A23.92,23.92,0,0,0,529.51,55a24.29,24.29,0,0,0-9.46,1.74,18.82,18.82,0,0,0-7,5,22.31,22.31,0,0,0-4.36,7.94,33.93,33.93,0,0,0-1.52,10.55,34,34,0,0,0,1.52,10.59,22.27,22.27,0,0,0,4.36,8,18.53,18.53,0,0,0,7,5,24.66,24.66,0,0,0,9.46,1.71,24.28,24.28,0,0,0,9.38-1.71,18.5,18.5,0,0,0,7-5,22.44,22.44,0,0,0,4.37-8,34.32,34.32,0,0,0,1.51-10.59"/><path d="M694,111.23a9,9,0,0,1,.74-3.63,9.14,9.14,0,0,1,2-2.93,9.6,9.6,0,0,1,3-2,9.81,9.81,0,0,1,3.79-.73,9.63,9.63,0,0,1,3.74.73,10,10,0,0,1,3,2,9.06,9.06,0,0,1,2,2.93,9,9,0,0,1,.73,3.63,9.17,9.17,0,0,1-.73,3.66,8.84,8.84,0,0,1-2,3,9.4,9.4,0,0,1-3,2,9.8,9.8,0,0,1-3.74.7,10,10,0,0,1-3.79-.7,9.06,9.06,0,0,1-3-2,8.91,8.91,0,0,1-2-3,9.17,9.17,0,0,1-.74-3.66"/><path d="M746.54,93.34v26.4H728.22v-79h27.86a45.94,45.94,0,0,1,14.34,2,27.53,27.53,0,0,1,9.86,5.44A21.22,21.22,0,0,1,786,56.38a27.71,27.71,0,0,1,1.85,10.19A30.06,30.06,0,0,1,786,77.41a21.73,21.73,0,0,1-5.8,8.45,27.34,27.34,0,0,1-9.89,5.51,45.38,45.38,0,0,1-14.18,2Zm0-13.82h9.54q7.15,0,10.3-3.41t3.14-9.54a14.28,14.28,0,0,0-.81-4.93,9.93,9.93,0,0,0-2.47-3.83,11.15,11.15,0,0,0-4.17-2.46,18.42,18.42,0,0,0-6-.87h-9.54Z"/></g><polygon points="603.01 102.25 632.28 102.25 632.28 116.88 584.69 116.88 584.69 37.91 603.01 37.91 603.01 102.25"/><polygon points="693.96 37.91 693.96 52.43 671.74 52.43 671.74 116.88 653.42 116.88 653.42 52.43 631.2 52.43 631.2 37.91 693.96 37.91"/><polygon points="821.12 102.25 850.39 102.25 850.39 116.88 802.8 116.88 802.8 37.91 821.12 37.91 821.12 102.25"/></g></svg></span>
+   <p>MW VOLT Pre Sp. z o.o.<br>Instalacje elektryczne, fotowoltaika, generalne wykonawstwo inwestycji.</p>
+  </div>
+  <div>
+   <h4>Kontakt</h4>
+   <ul><li><a href="tel:+48502662085">502 662 085</a></li><li><a href="mailto:mwvolt@op.pl">mwvolt@op.pl</a></li><li>ul. Wiejska 10<br>44-200 Rybnik</li></ul>
+  </div>
+  <div>
+   <h4>Na stronie</h4>
+   <ul><li><a href="#oferta">Oferta</a></li><li><a href="#fotowoltaika">Fotowoltaika</a></li><li><a href="#realizacje">Realizacje</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+  </div>
+  <div class="dol"><span>© 2026 MW VOLT Pre Sp. z o.o.</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=mwvolt.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+ </div>
+</footer>
+
+<nav class="pasek" id="pasek" aria-label="Szybki kontakt">
+ <a href="tel:+48502662085"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Zadzwoń</a>
+ <a href="#kontakt">Wycena</a>
+</nav>
+
+<script>
+(function(){
+ var n=document.getElementById('nag'),b=n.querySelector('.burger');
+ function sc(){n.classList.toggle('on',window.scrollY>40)}
+ sc();window.addEventListener('scroll',sc,{passive:true});
+ b.addEventListener('click',function(){var o=n.classList.toggle('menu');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu')});
+ n.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('menu');b.setAttribute('aria-expanded','false')})});
+ // przeciaganie myszka + strzalki
+ document.querySelectorAll('.tor,.galeria').forEach(function(t){
+  var d=false,x0=0,s0=0,ruch=0;
+  t.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;d=true;ruch=0;x0=e.clientX;s0=t.scrollLeft});
+  window.addEventListener('pointermove',function(e){if(!d)return;var dx=e.clientX-x0;ruch=Math.abs(dx);if(ruch>4)t.classList.add('ciag');t.scrollLeft=s0-dx});
+  window.addEventListener('pointerup',function(){if(!d)return;d=false;t.classList.remove('ciag')});
+  t.addEventListener('dragstart',function(e){e.preventDefault()});
+ });
+ document.querySelectorAll('.str').forEach(function(s){
+  var t=document.getElementById(s.dataset.tor);
+  s.querySelectorAll('button').forEach(function(k){k.addEventListener('click',function(){var c=t.firstElementChild;t.scrollBy({left:(+k.dataset.k)*(c.getBoundingClientRect().width+16),behavior:'smooth'})})});
+ });
+ // pasek kontaktu dopiero po przewinieciu za przyciski z pierwszego ekranu
+ var p=document.getElementById('pasek'),c=document.querySelector('.hero .cta');
+ if(p&&c&&'IntersectionObserver' in window){new IntersectionObserver(function(e){p.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(c)}
+})();
+</script>
+</body>
+</html>
